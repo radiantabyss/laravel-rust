@@ -4,6 +4,7 @@ version = "1.0.0"
 description = "RadiantAbyss stack for Laravel Rust: RA JSON responses, PHP-style input, rows as JSON, JWT auth with teams and roles, Mailgun mail."
 authors = ["RadiantAbyss"]
 license = "ISC"
+repository = "https://github.com/radiantabyss/laravel-rust"
 edition = "2024"
 rust-version = "1.99"
 
